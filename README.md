@@ -85,6 +85,6 @@ Analyze sales data using **Python (Pandas & Matplotlib)** to extract insights an
 
 ---
 
-✨ This project demonstrates how to use **Pandas for analysis** and **Matplotlib for visualization** on real-world CSV datasets.
+✨ This task demonstrates how to use **Pandas for analysis** and **Matplotlib for visualization** on real-world CSV datasets.
 
 ---
